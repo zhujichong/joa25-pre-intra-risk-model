@@ -1,0 +1,644 @@
+{
+  "app_title": "JOA25 Preoperative and Intraoperative Risk Prediction Model",
+  "subtitle": "Prediction of severe early poor recovery after cervical spine surgery",
+  "target": "Early_JOA_improvement_lt25",
+  "positive_class_definition": "Early JOA improvement rate <25%",
+  "clinical_definition": "Severe early poor recovery",
+  "model_name": "SVM_Kernel",
+  "threshold": 0.5,
+  "features_used_n": 71,
+  "training_n": 3123,
+  "validation_n": 1508,
+  "validation_auc": 0.9633763672225211,
+  "validation_auc_ci": "0.963 (0.941-0.980)",
+  "validation_accuracy": 0.9741379310344828,
+  "validation_sensitivity": 0.6153846153846154,
+  "validation_specificity": 0.9937062937062937,
+  "validation_f1": 0.7111111111111111,
+  "numeric_features": [
+    {
+      "name": "Classification_of_neural_function",
+      "default": 4.0,
+      "median": 4.0,
+      "mean": 3.708293307716939,
+      "scale": 0.4545480150218859,
+      "min": 3.0,
+      "max": 4.0
+    },
+    {
+      "name": "Preoperative_VAS_score",
+      "default": 4.0,
+      "median": 4.0,
+      "mean": 3.8530259365994235,
+      "scale": 1.9212430354956775,
+      "min": 0.0,
+      "max": 8.0
+    },
+    {
+      "name": "WBC",
+      "default": 9.02,
+      "median": 9.02,
+      "mean": 10.287518411783541,
+      "scale": 4.493683739821427,
+      "min": 2.25,
+      "max": 30.24
+    },
+    {
+      "name": "RBC",
+      "default": 4.4,
+      "median": 4.4,
+      "mean": 4.430569964777457,
+      "scale": 0.6106044902946147,
+      "min": 1.72,
+      "max": 7.55
+    },
+    {
+      "name": "HCT",
+      "default": 0.39,
+      "median": 0.39,
+      "mean": 0.3865088056356068,
+      "scale": 0.04556434650799828,
+      "min": 0.197,
+      "max": 0.529
+    },
+    {
+      "name": "MCV",
+      "default": 89.9,
+      "median": 89.9,
+      "mean": 88.8057957092539,
+      "scale": 7.702266781665031,
+      "min": 55.8,
+      "max": 135.5
+    },
+    {
+      "name": "MEHC",
+      "default": 29.7,
+      "median": 29.7,
+      "mean": 29.264073006724306,
+      "scale": 3.0003078607835394,
+      "min": 16.6,
+      "max": 45.9
+    },
+    {
+      "name": "MCHC",
+      "default": 331.0,
+      "median": 331.0,
+      "mean": 329.7832212616074,
+      "scale": 11.094480296510802,
+      "min": 287.0,
+      "max": 388.0
+    },
+    {
+      "name": "PLT",
+      "default": 233.0,
+      "median": 233.0,
+      "mean": 235.63272494396415,
+      "scale": 65.38720782392775,
+      "min": 54.0,
+      "max": 553.0
+    },
+    {
+      "name": "PDW",
+      "default": 0.28,
+      "median": 0.28,
+      "mean": 4.382286263208453,
+      "scale": 6.418904947294996,
+      "min": 0.08,
+      "max": 48.0
+    },
+    {
+      "name": "Neutrophil_absolute_value",
+      "default": 6.61,
+      "median": 6.61,
+      "mean": 8.23648735190522,
+      "scale": 4.736282603461921,
+      "min": 0.9,
+      "max": 29.43
+    },
+    {
+      "name": "NEUT",
+      "default": 0.733,
+      "median": 0.733,
+      "mean": 1.718100224143452,
+      "scale": 7.946766389252334,
+      "min": 0.355,
+      "max": 92.9
+    },
+    {
+      "name": "Lymphocyte_absolute_value",
+      "default": 1.47,
+      "median": 1.47,
+      "mean": 1.4853634325968617,
+      "scale": 0.6877312524072356,
+      "min": 0.2,
+      "max": 4.89
+    },
+    {
+      "name": "LYM",
+      "default": 0.182,
+      "median": 0.182,
+      "mean": 0.1915020813320525,
+      "scale": 0.12763031330240468,
+      "min": 0.011,
+      "max": 0.543
+    },
+    {
+      "name": "Monocyte_absolute_value",
+      "default": 0.45,
+      "median": 0.45,
+      "mean": 0.4807877041306436,
+      "scale": 0.31254200473269295,
+      "min": 0.01,
+      "max": 2.38
+    },
+    {
+      "name": "MONO",
+      "default": 0.057,
+      "median": 0.057,
+      "mean": 0.05195485110470702,
+      "scale": 0.03024922962743677,
+      "min": 0.001,
+      "max": 0.193
+    },
+    {
+      "name": "Eosinophil_absolute_value",
+      "default": 0.05,
+      "median": 0.05,
+      "mean": 0.09842779378802433,
+      "scale": 0.16072161606279486,
+      "min": 0.0,
+      "max": 4.29
+    },
+    {
+      "name": "EO",
+      "default": 0.007,
+      "median": 0.007,
+      "mean": 0.013662183797630484,
+      "scale": 0.021082782141356126,
+      "min": 0.0,
+      "max": 0.225
+    },
+    {
+      "name": "BASO",
+      "default": 0.02,
+      "median": 0.02,
+      "mean": 0.024582132564841503,
+      "scale": 0.04148666086946912,
+      "min": 0.0,
+      "max": 2.0
+    },
+    {
+      "name": "CV",
+      "default": 0.24,
+      "median": 0.24,
+      "mean": 4.047560038424591,
+      "scale": 5.770544020497972,
+      "min": 0.11,
+      "max": 19.1
+    },
+    {
+      "name": "PCT",
+      "default": 0.21,
+      "median": 0.21,
+      "mean": 0.21560358629522897,
+      "scale": 0.05739219450151846,
+      "min": 0.05,
+      "max": 0.52
+    },
+    {
+      "name": "TBil",
+      "default": 11.1,
+      "median": 11.1,
+      "mean": 11.934261927633685,
+      "scale": 5.396653235657375,
+      "min": 2.2,
+      "max": 148.8
+    },
+    {
+      "name": "DBil",
+      "default": 3.3,
+      "median": 3.3,
+      "mean": 3.8662183797630485,
+      "scale": 3.093649100648922,
+      "min": 0.1,
+      "max": 139.7
+    },
+    {
+      "name": "IBil",
+      "default": 7.6,
+      "median": 7.6,
+      "mean": 8.076625040025615,
+      "scale": 3.577503517963954,
+      "min": 0.3,
+      "max": 35.9
+    },
+    {
+      "name": "DBil_TBil_ratio",
+      "default": 0.3,
+      "median": 0.3,
+      "mean": 0.3244636567403138,
+      "scale": 0.10895095005599718,
+      "min": 0.0,
+      "max": 1.3
+    },
+    {
+      "name": "TB",
+      "default": 66.7,
+      "median": 66.7,
+      "mean": 66.58693563880884,
+      "scale": 7.344431105224304,
+      "min": 41.1,
+      "max": 127.6
+    },
+    {
+      "name": "ALB",
+      "default": 39.6,
+      "median": 39.6,
+      "mean": 40.14255523535062,
+      "scale": 5.445180897615429,
+      "min": 24.5,
+      "max": 57.0
+    },
+    {
+      "name": "GLB",
+      "default": 26.6,
+      "median": 26.6,
+      "mean": 26.433397374319565,
+      "scale": 4.665218886642007,
+      "min": 13.5,
+      "max": 78.9
+    },
+    {
+      "name": "ALB_GLB_ratio",
+      "default": 1.5,
+      "median": 1.5,
+      "mean": 1.5661863592699328,
+      "scale": 0.33179726744735,
+      "min": 0.6,
+      "max": 3.1
+    },
+    {
+      "name": "GGT",
+      "default": 24.0,
+      "median": 24.0,
+      "mean": 31.022414345180916,
+      "scale": 31.08972086066892,
+      "min": 2.0,
+      "max": 561.0
+    },
+    {
+      "name": "TBA",
+      "default": 3.3,
+      "median": 3.3,
+      "mean": 4.724655779699007,
+      "scale": 8.956571877490743,
+      "min": 0.0,
+      "max": 198.6
+    },
+    {
+      "name": "AST",
+      "default": 21.0,
+      "median": 21.0,
+      "mean": 24.19020172910663,
+      "scale": 12.672846212088475,
+      "min": 3.0,
+      "max": 200.0
+    },
+    {
+      "name": "ALT",
+      "default": 20.0,
+      "median": 20.0,
+      "mean": 25.077489593339738,
+      "scale": 20.710044398959074,
+      "min": 1.0,
+      "max": 535.0
+    },
+    {
+      "name": "AST_ALT_ratio",
+      "default": 1.1,
+      "median": 1.1,
+      "mean": 1.2303874479666987,
+      "scale": 1.2093411420350964,
+      "min": 0.1,
+      "max": 40.0
+    },
+    {
+      "name": "ALP",
+      "default": 71.0,
+      "median": 71.0,
+      "mean": 72.75504322766571,
+      "scale": 23.718500746038355,
+      "min": 25.0,
+      "max": 261.0
+    },
+    {
+      "name": "PAB",
+      "default": 247.0,
+      "median": 247.0,
+      "mean": 247.1688120397054,
+      "scale": 57.75402067694023,
+      "min": 39.9,
+      "max": 519.0
+    },
+    {
+      "name": "ChE",
+      "default": 8049.0,
+      "median": 8049.0,
+      "mean": 8006.347102145373,
+      "scale": 1701.908819837618,
+      "min": 2342.0,
+      "max": 13776.0
+    },
+    {
+      "name": "BUN",
+      "default": 4.99,
+      "median": 4.99,
+      "mean": 5.15338776817163,
+      "scale": 1.5548893845579284,
+      "min": 1.44,
+      "max": 13.36
+    },
+    {
+      "name": "Cr",
+      "default": 64.0,
+      "median": 64.0,
+      "mean": 65.25008005123279,
+      "scale": 15.349318062871486,
+      "min": 28.0,
+      "max": 183.0
+    },
+    {
+      "name": "UA",
+      "default": 279.0,
+      "median": 279.0,
+      "mean": 280.5590778097983,
+      "scale": 86.06679236154005,
+      "min": 20.0,
+      "max": 617.0
+    },
+    {
+      "name": "HCO",
+      "default": 24.3,
+      "median": 24.3,
+      "mean": 24.24902337495997,
+      "scale": 2.511699459068397,
+      "min": 14.7,
+      "max": 35.4
+    },
+    {
+      "name": "Ccr",
+      "default": 101.0,
+      "median": 101.0,
+      "mean": 103.28338136407301,
+      "scale": 23.503865696676673,
+      "min": 33.0,
+      "max": 228.0
+    },
+    {
+      "name": "Cys_C",
+      "default": 0.83,
+      "median": 0.83,
+      "mean": 0.8328946525776497,
+      "scale": 0.29092168193697227,
+      "min": 0.15,
+      "max": 9.88
+    },
+    {
+      "name": "BMI",
+      "default": 23.43,
+      "median": 23.43,
+      "mean": 23.69311879602946,
+      "scale": 3.2314721869967484,
+      "min": 15.52,
+      "max": 46.06
+    },
+    {
+      "name": "Age",
+      "default": 55.0,
+      "median": 55.0,
+      "mean": 55.34101825168108,
+      "scale": 10.334399491990695,
+      "min": 19.0,
+      "max": 86.0
+    },
+    {
+      "name": "ESR",
+      "default": 13.0,
+      "median": 13.0,
+      "mean": 16.23246878001921,
+      "scale": 14.739505921003422,
+      "min": 0.0,
+      "max": 101.0
+    },
+    {
+      "name": "NLR",
+      "default": 4.4846,
+      "median": 4.4846,
+      "mean": 8.215657188600705,
+      "scale": 7.955560952899233,
+      "min": 0.6767,
+      "max": 85.3636
+    },
+    {
+      "name": "PLR",
+      "default": 156.338,
+      "median": 156.338,
+      "mean": 201.2847749279539,
+      "scale": 129.22812603269557,
+      "min": 31.1047,
+      "max": 1110.0
+    },
+    {
+      "name": "MLR",
+      "default": 0.2857,
+      "median": 0.2857,
+      "mean": 0.3613506564201089,
+      "scale": 0.3062270238768404,
+      "min": 0.0096,
+      "max": 3.8333
+    },
+    {
+      "name": "SII",
+      "default": 1028.6182,
+      "median": 1028.6182,
+      "mean": 1936.9683879282738,
+      "scale": 1985.2158967485896,
+      "min": 91.3534,
+      "max": 15792.2727
+    },
+    {
+      "name": "PNI",
+      "default": 47.15,
+      "median": 47.15,
+      "mean": 47.569372398334934,
+      "scale": 7.21881797827667,
+      "min": 26.95,
+      "max": 69.3
+    },
+    {
+      "name": "AGR",
+      "default": 1.5205,
+      "median": 1.5205,
+      "mean": 1.5621209414024975,
+      "scale": 0.32895994940031287,
+      "min": 0.6084,
+      "max": 3.1288
+    },
+    {
+      "name": "ALI",
+      "default": 197.4161,
+      "median": 197.4161,
+      "mean": 292.1502059558117,
+      "scale": 286.0369776766745,
+      "min": 6.6645,
+      "max": 1925.28
+    }
+  ],
+  "categorical_features": [
+    {
+      "name": "OPLL",
+      "default": "No",
+      "options": [
+        "No",
+        "Yes"
+      ]
+    },
+    {
+      "name": "OALL",
+      "default": "No",
+      "options": [
+        "No",
+        "Yes"
+      ]
+    },
+    {
+      "name": "Gender",
+      "default": "male",
+      "options": [
+        "female",
+        "male"
+      ]
+    },
+    {
+      "name": "Emergency_admission",
+      "default": "No",
+      "options": [
+        "No",
+        "Yes"
+      ]
+    },
+    {
+      "name": "History_of_cervical_spine_surgery",
+      "default": "No",
+      "options": [
+        "No",
+        "Yes"
+      ]
+    },
+    {
+      "name": "Cervical_instability",
+      "default": "No",
+      "options": [
+        "No",
+        "Yes"
+      ]
+    },
+    {
+      "name": "Diabetes",
+      "default": "No",
+      "options": [
+        "No",
+        "Yes"
+      ]
+    },
+    {
+      "name": "Hypertension",
+      "default": "No",
+      "options": [
+        "No",
+        "Yes"
+      ]
+    },
+    {
+      "name": "CHD",
+      "default": "No",
+      "options": [
+        "No",
+        "Yes"
+      ]
+    },
+    {
+      "name": "Abnormal_liver_and_kidney_function",
+      "default": "No",
+      "options": [
+        "No",
+        "Yes"
+      ]
+    },
+    {
+      "name": "Cerebrovascular_Disease",
+      "default": "No",
+      "options": [
+        "No",
+        "Yes"
+      ]
+    },
+    {
+      "name": "Peptic_ulcer",
+      "default": "No",
+      "options": [
+        "No",
+        "Yes"
+      ]
+    },
+    {
+      "name": "Cancer",
+      "default": "No",
+      "options": [
+        "No",
+        "Yes"
+      ]
+    },
+    {
+      "name": "Osteoporosis",
+      "default": "No",
+      "options": [
+        "No",
+        "Yes"
+      ]
+    },
+    {
+      "name": "AS",
+      "default": "No",
+      "options": [
+        "No",
+        "Yes"
+      ]
+    },
+    {
+      "name": "Rheumatoid_arthritis",
+      "default": "No",
+      "options": [
+        "No",
+        "Yes"
+      ]
+    },
+    {
+      "name": "Cigarette",
+      "default": "No",
+      "options": [
+        "No",
+        "Yes"
+      ]
+    },
+    {
+      "name": "hs_CRP",
+      "default": "More than 0.8 and less than 10",
+      "options": [
+        "Less than or equal to 0.8",
+        "More than 0.8 and less than 10",
+        "More than 10"
+      ]
+    }
+  ]
+}
